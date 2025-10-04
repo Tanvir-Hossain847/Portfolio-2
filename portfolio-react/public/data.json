@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "The Avenue",
+    "description": "Premium convention hall with a futuristic architectural design for conferences, meetings, and events.",
+    "logo": "https://i.ibb.co.com/qMr8jt8t/avanue-3-0-1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "ZARAVA",
+    "description": "Modern and stylish convention hall with an elegant geometric identity for corporate",
+    "logo": "https://i.ibb.co.com/Qhcmkn4/ZARVAAH-3.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Deshio Closet",
+    "description": "Trendy and fashionable clothing brand offering modern styles with a touch of elegance.",
+    "logo": "https://i.ibb.co.com/G6zPhnq/dashio-2.jpg"
+  }
+]
