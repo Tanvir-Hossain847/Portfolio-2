@@ -2,7 +2,7 @@ import React from 'react';
 
 const InfoSection = () => {
     return (
-        <div className='w-3/4 mx-auto'>
+        <div className='w-3/4 mx-auto my-20'>
             <h4 className='text-white font-bold primary py-3 text-lg'>FEATURED PROJECTS</h4>
             <div className="flex items-center gap-35">
             <div className="">

@@ -16,5 +16,47 @@
     "title": "Deshio Closet",
     "description": "Trendy and fashionable clothing brand offering modern styles with a touch of elegance.",
     "logo": "https://i.ibb.co.com/G6zPhnq/dashio-2.jpg"
+  },
+   {
+    "id": 4,
+    "title": "Pro Mover",
+    "brand": "Logistics App UI",
+    "logo": "https://i.ibb.co.com/7ttrVMwL/PRO-MOVER-2-0-2.jpg",
+    "description": "Designed a clean and efficient logistics interface helping users book and track moves easily."
+  },
+  {
+    "id": 5,
+    "title": "Probashgami",
+    "brand": "Overseas Platform",
+    "logo": "https://i.ibb.co.com/RGc6v0x4/PROBASHGAMI-2.jpg",
+    "description": "Built a digital platform connecting expats to resources, jobs, and communities abroad."
+  },
+  {
+    "id": 6,
+    "title": "Chronovate",
+    "brand": "Time Tracking SaaS",
+    "logo": "https://i.ibb.co.com/Zz3nWgW9/CHRONOS-2-0-2.jpg",
+    "description": "Crafted a modern SaaS dashboard for effortless time tracking and productivity management."
+  },
+  {
+    "id": 7,
+    "title": "Direveil",
+    "brand": "Creative Agency Website",
+    "logo": "https://i.ibb.co.com/N6kkBQG5/dairveil-3.jpg",
+    "description": "Developed a bold and immersive web design for a premium creative agency brand."
+  },
+  {
+    "id": 8,
+    "title": "Land",
+    "brand": "Real Estate UI Design",
+    "logo": "https://i.ibb.co.com/xqkQR13M/LAND-2.jpg",
+    "description": "Designed a property listing UI focusing on visuals, usability, and search experience."
+  },
+  {
+    "id": 9,
+    "title": "Xerkon",
+    "brand": "Digital Printing Co.",
+    "logo": "https://i.ibb.co.com/s74YyvK/xerkon-1.jpg",
+    "description": "Revamped a corporate printing brand with clean layouts and strong visual hierarchy."
   }
 ]
